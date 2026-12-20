@@ -112,3 +112,14 @@ npm run htyf
 3. 需要在 App 上体验或对外发版时，执行 `npm run htyf` 完成打包。
 4. 上传生成的 zip 资源到 `zipUrl` 对应位置，他人即可通过该地址获取或更新游戏资源。
 
+## 在新目录构建
+
+使用 Godot 4.7 和 pnpm 10。构建脚本先导入项目字体，确保首次读取界面主题时已有字体缓存。
+若 Godot 不在 PATH 中，先设置环境变量 GODOT_BIN 指向可执行文件。
+
+```sh
+pnpm install --frozen-lockfile
+export GODOT_BIN=/Applications/Godot.app/Contents/MacOS/Godot
+pnpm run build --platform ios --godot-bin "$GODOT_BIN"
+pnpm run build --platform android --godot-bin "$GODOT_BIN"
+```

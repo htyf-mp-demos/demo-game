@@ -375,8 +375,14 @@ tile_set = SubResource("TileSet_jicip")
 
 [node name="Coins" type="Node" parent="."]
 
+[node name="Coin3" parent="Coins" instance=ExtResource("2_jicip")]
+position = Vector2(204, 536)
+
+[node name="Coin4" parent="Coins" instance=ExtResource("2_jicip")]
+position = Vector2(271, 526)
+
 [node name="Coin" parent="Coins" instance=ExtResource("2_jicip")]
-position = Vector2(102, 268)
+position = Vector2(181, 270)
 
 [node name="Coin2" parent="Coins" instance=ExtResource("2_jicip")]
 position = Vector2(234, 253)
